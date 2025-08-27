@@ -1,0 +1,62 @@
+# Node
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.package-lock.json
+
+# Vite/React build
+frontend/dist/
+**/dist/
+*.local
+
+# Env files
+.env
+.env.*
+backend/.env
+
+# Logs
+logs/
+**/logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+*.swp
+
+# Python
+backend/venv/
+**/venv/
+**/.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cache
+.cache/
+**/.cache/
+
+# Coverage / test
+coverage/
+.coverage*
+pytest_cache/
+
+# Misc
+*.pid
+*.seed
+
+# Build outputs (backend serving static)
+backend/frontend/
+
+# Optional: keep PDF but ignore other large binaries
+# Uncomment to ignore all PDFs except the specific one
+# *.pdf
+# !backend/chatbot.pdf
