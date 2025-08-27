@@ -1,0 +1,46 @@
+{
+  "name": "vishwakarma-university-ai",
+  "version": "2.0.0",
+  "description": "Ultra-professional AI chatbot for Vishwakarma University with modern React UI, Node.js backend, and Python LangChain worker",
+  "main": "backend/server.js",
+  "scripts": {
+    "setup": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm start",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "clean": "rm -rf node_modules backend/node_modules frontend/node_modules",
+    "test": "echo \"Tests not configured yet\" && exit 0"
+  },
+  "keywords": [
+    "ai",
+    "chatbot",
+    "university",
+    "react",
+    "nodejs",
+    "python",
+    "langchain",
+    "chatgroq",
+    "professional-ui",
+    "enterprise"
+  ],
+  "author": "Vishwakarma University Development Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/vishwakarma-university-ai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/vishwakarma-university-ai/issues"
+  },
+  "homepage": "https://github.com/your-username/vishwakarma-university-ai#readme"
+}
